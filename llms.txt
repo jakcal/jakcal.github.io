@@ -6,6 +6,7 @@
 
 - Name: Yassine Chandid
 - Role: Technical Lead & Architect
+- Main language: Go (expert); also TypeScript/Node, Flutter, React/Next.js, PostgreSQL
 - Based in: Casablanca, Morocco (UTC+1)
 - Languages: English, French, Arabic
 - Works with: governments, regulated organisations, systems integrators, and founders building secure products
@@ -27,7 +28,7 @@
 - SRM: MyDEV, HR self-service platform in production across several regions. Led the development team and ran the security audits.
 - AOS (SRM's employee association): MyAOS member portal and back-office, no-code approval circuits, 15+ staff roles. Via UDAT. https://yassinech.com/projects/aos
 - UDAT: systems integrator, delivery partner.
-- Eventflo: events platform. https://eventflo.io/
+- Eventflo: events platform, Go backend. https://eventflo.io/
 - Putora: job marketplace, four production surfaces on one backend (Flutter, Node, React, AWS). https://yassinech.com/projects/putora
 
 ## Products
