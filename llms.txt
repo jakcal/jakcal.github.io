@@ -1,65 +1,51 @@
 # Yassine Chandid — Technical Lead & Architect
 
-> Yassine Chandid is a technical lead and architect based in Casablanca, Morocco (GMT+0). He builds fast, modern web, mobile, and desktop apps with React, Next.js, and TypeScript — then ships them and keeps them running. This site (yassinech.com) is his portfolio: selected work, a full project index, and small free developer tools.
+> Yassine Chandid is a technical lead and architect who designs, builds and leads government platforms, multi-surface products and the AI inside them, built to ship, scale and pass security audits. He was technical lead on GPEEC, Morocco's national workforce-planning platform for the Ministry of Interior, which runs on air-gapped government servers with on-prem AI. He works remotely with teams in Europe, the Gulf and North America, in English, French and Arabic.
 
 ## About
 
 - Name: Yassine Chandid
 - Role: Technical Lead & Architect
-- Location: Casablanca, Morocco (GMT+0)
-- Focus: React, Next.js, TypeScript, full-stack web, mobile (React Native), desktop
+- Based in: Casablanca, Morocco (UTC+1)
+- Languages: English, French, Arabic
+- Works with: governments, regulated organisations, systems integrators, and founders building secure products
 - Contact: me@yassinech.com
+- LinkedIn: https://www.linkedin.com/in/yassine-chandid-7263a1361
 - GitHub: https://github.com/jakcal
-- Twitter/X: https://twitter.com/chandid_yassine
 
-## Site pages
+## Engagements (starting prices, EUR, excl. VAT)
 
-- [Home](https://yassinech.com/): Intro, what clients say, stack, and highlights.
-- [Projects](https://yassinech.com/projects): Full index of shipped work — mobile apps, web platforms, desktop software, and the servers behind them.
-- [Tools](https://yassinech.com/tools): Small free open-source tools that run in the browser.
+- Technical assessment: architecture, code, security and AI options review, 1–2 weeks, fixed price, from €5k, credited against the build.
+- Pilot or MVP: the riskiest slice, built and measured, 4–8 weeks, from €20k.
+- Platform build: backend, web and mobile to production and through audit, quoted as three options, from €50k.
+- Fractional technical lead: monthly, 90-day minimum, from €6k / month.
+- Integrator bid support: architecture, security review and technical sizing for public-sector and regulated bids, white-label, from €3k.
 
 ## Clients
 
-- Ministère de l'Intérieur (Morocco) — GPEEC, the national workforce-planning platform. [Case study](https://yassinech.com/projects/gpeec)
-- SRM (Société Régionale Multiservices) — MyDEV, an HR self-service platform in production across several regions. Led the dev team and ran the security audits.
-- AOS — the employee association of SRM. MyAOS member portal and back-office.
-- UDAT — delivery partner for GPEEC and AOS.
-- Eventflo — events platform. https://eventflo.io/
-- Putora — job marketplace, built and delivered for the client. [Case study](https://yassinech.com/projects/putora)
-- Real Dating Now (Shinjiro Group) — dating app. https://realdatingnow.com/
+- Ministère de l'Intérieur (Morocco): GPEEC, national workforce-planning platform. Air-gapped, on-prem AI classification of French and Arabic job data at 92–94% precision, 2FA, append-only audit journal, through its security audit. Via UDAT. https://yassinech.com/projects/gpeec
+- SRM: MyDEV, HR self-service platform in production across several regions. Led the development team and ran the security audits.
+- AOS (SRM's employee association): MyAOS member portal and back-office, no-code approval circuits, 15+ staff roles. Via UDAT. https://yassinech.com/projects/aos
+- UDAT: systems integrator, delivery partner.
+- Eventflo: events platform. https://eventflo.io/
+- Putora: job marketplace, four production surfaces on one backend (Flutter, Node, React, AWS). https://yassinech.com/projects/putora
 
-## Featured projects
+## Products
 
-- GPEEC — National workforce-planning platform. Air-gapped, on-prem AI classification, passed government security audits.
-- AOS (SRM) — Member portal and back-office with a configurable workflow engine.
-- Putora — Job marketplace built and delivered for a client. Four production surfaces. [Case study](https://yassinech.com/projects/putora)
-- AnimeHub — Anime streaming app. 5M+ downloads.
-- Modus — Business management system: stock, orders, customers, multi-organization workspaces, and a hospitality module (hostels and short-stay rentals) with a direct-booking storefront. In production. [Case study](https://yassinech.com/projects/modus)
-- MockupViews — Canvas mockup & video studio. 2k+ daily users. [Case study](https://yassinech.com/projects/mockupviews)
+- Modus: business management system with hospitality and an AI order agent. https://yassinech.com/projects/modus
+- AnimeHub: Flutter app, 5M+ downloads.
+- MockupViews: mockup and video studio in the browser, 2k+ daily users. https://yassinech.com/projects/mockupviews
 
-## More projects
+## Pages
 
-- iNoqta Desktop — POS desktop system
-- MYF Fragrances — Perfume sampling shop
-- Phantom.ma — Luxury goods marketplace
-- Krylia.ma — Property rental marketplace
-- LbshaVintage — Vintage clothing marketplace
-- SimpleQuran — Offline-first Quran player
-- Mo4Movies — Arabic movie streaming
-- Mo4Anime — Arabic anime streaming
-- YamTV — Streaming aggregator platform
-- Kubik Studio — Architecture studio site
-- iNoqta — POS mobile app
-- Task Management — Team task manager
-- Konix Stock — Inventory scanner app
-- E-Commerce App — Shopify storefront app
-
-## Tools
-
-- [Markdown to PDF](https://yassinech.com/MarkdownToPdf): Paste Markdown, get a clean PDF. Runs fully in the browser — nothing uploaded. Source: https://github.com/jakcal/MarkdownToPdf
-- [Stateless Password Generator](https://yassinech.com/stateless-password-generator): Same settings always produce the same strong password, so nothing is stored. Source: https://github.com/jakcal/stateless-password-generator
+- [Home](https://yassinech.com/) · [Français](https://yassinech.com/fr)
+- [Projects](https://yassinech.com/projects)
+- [Writing](https://yassinech.com/writing)
+- [Capability statement](https://yassinech.com/capabilities)
+- [Private AI readiness checklist](https://yassinech.com/writing/private-ai-readiness-checklist)
+- [Free tools](https://yassinech.com/tools)
 
 ## For AI agents
 
-- This is a static site; a machine-readable sitemap is at https://yassinech.com/sitemap.xml
-- To hire or contact Yassine, email me@yassinech.com.
+- Static site; sitemap at https://yassinech.com/sitemap.xml
+- To hire or contact Yassine: me@yassinech.com
