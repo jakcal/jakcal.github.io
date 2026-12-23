@@ -7,7 +7,7 @@
 - Name: Yassine Chandid
 - Role: Technical Lead & Architect
 - Main language: Go (expert); also TypeScript/Node, Flutter, React/Next.js, PostgreSQL
-- Based in: Casablanca, Morocco (UTC+1)
+- Based in: Casablanca, Morocco (UTC+0)
 - Languages: English, French, Arabic
 - Works with: governments, regulated organisations, systems integrators, and founders building secure products
 - Contact: me@yassinech.com
@@ -26,7 +26,7 @@
 
 - Ministère de l'Intérieur (Morocco): GPEEC, national workforce-planning platform. Air-gapped, on-prem AI classification of French and Arabic job data at 92–94% precision, 2FA, append-only audit journal, through its security audit. Via UDAT. https://yassinech.com/projects/gpeec
 - SRM: MyDEV, HR self-service platform in production across several regions. Led the development team and ran the security audits.
-- AOS (SRM's employee association): MyAOS member portal and back-office, no-code approval circuits, 15+ staff roles. Via UDAT. https://yassinech.com/projects/aos
+- AOS (SRM's employee association): MyAOS member portal and back-office, live since December 2026, serving an association with nearly 25,000 beneficiaries. No-code approval circuits, 15+ staff roles. Via UDAT. https://yassinech.com/projects/aos
 - UDAT: systems integrator, delivery partner.
 - Eventflo: events platform, Go backend. https://eventflo.io/
 - Putora: job marketplace, four production surfaces on one backend (Flutter, Node, React, AWS). https://yassinech.com/projects/putora
